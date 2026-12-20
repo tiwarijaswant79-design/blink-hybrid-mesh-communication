@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build outputs
+build/
+dist/
+.pio/
+.cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+config.local.*
+*.pem
+*.key
+
+# Logs
+*.log

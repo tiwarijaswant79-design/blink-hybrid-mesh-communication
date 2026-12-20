@@ -1,0 +1,75 @@
+BLINK — GITHUB UPLOAD GUIDE
+===========================
+
+1) CREATE THE REPOSITORY
+------------------------
+Suggested repository name:
+blink-hybrid-mesh-communication
+
+Suggested description:
+BLink (BharatLink) is a hybrid mesh communication project exploring local device-to-device messaging, relay concepts, and optional gateway connectivity for low-connectivity situations.
+
+Suggested topics:
+blink, bharatlink, mesh-network, offline-communication, esp32, iot,
+embedded-systems, emergency-communication, wireless-communication
+
+Create a NEW empty repository on GitHub.
+Do not initialize it with a README, .gitignore, or license because these
+are already included in this package.
+
+2) EXTRACT THIS ZIP
+-------------------
+Extract BLink_GitHub_Repository.zip.
+Open a terminal inside the extracted BLink_GitHub_Repository folder.
+
+3) GIT COMMANDS
+--------------
+git init
+git add .
+git commit -m "Initial commit: BLink project documentation"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/blink-hybrid-mesh-communication.git
+git push -u origin main
+
+Replace YOUR-USERNAME with your GitHub username.
+
+If Git says the remote already exists:
+git remote set-url origin https://github.com/YOUR-USERNAME/blink-hybrid-mesh-communication.git
+
+4) BEFORE MAKING THE REPOSITORY PUBLIC
+--------------------------------------
+[ ] Confirm the event wording and presentation status at IIT Bhubaneswar.
+[ ] Confirm Ashutosh Rath's preferred name and project credit.
+[ ] Add actual prototype photos and demo evidence.
+[ ] Test the included ESP-NOW starter sketch on all three boards before claiming it works on your hardware.
+[ ] Replace or supplement the starter sketch with the team's actual firmware if different.
+[ ] Check that no Wi-Fi passwords, API keys, private keys, or personal data are present.
+[ ] Confirm the team is comfortable with public disclosure and IP implications.
+[ ] Check all claims in README against what has actually been built and tested.
+
+5) GITHUB ABOUT SECTION
+----------------------
+Description:
+BLink (BharatLink) — Hybrid Mesh Communication Infrastructure exploring
+offline local messaging, multi-node relay concepts, and optional gateways.
+
+Website:
+Leave blank unless you have a project website or demo URL.
+
+Topics:
+blink, bharatlink, mesh-network, offline-communication, esp32, iot,
+embedded-systems, emergency-communication, wireless-communication
+
+6) IMPORTANT
+------------
+This package includes documentation and a proposed ESP-NOW one-hop broadcast
+starter sketch for three ESP32 boards. It does NOT contain measured range
+results, prototype photos, or a working mobile application. Add those only from your real project files.
+
+The starter sketch is explicitly described as a one-hop ESP-NOW broadcast
+demo. Multi-hop mesh, store-and-forward, end-to-end encryption, phone
+integration, and gateway features remain planned / in-progress unless you
+have verified implementation evidence.
+
+Do not add an open-source license until all contributors and relevant
+institution/event terms have been checked.

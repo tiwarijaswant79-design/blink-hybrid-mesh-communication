@@ -175,3 +175,5 @@ Thanks to everyone who has supported the team's learning, experimentation, and p
 ---
 
 **BLink — exploring communication that can keep moving when connectivity cannot.**
+
+Updates on 22nd DEC
